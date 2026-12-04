@@ -1,5 +1,5 @@
 #include <stdio.h>
-// Hello World
+//////////// Hello World
 
 // int main(void) {
 //     printf("Hello world!\n");
@@ -11,6 +11,8 @@
 // printf("%u\n", j);
 
 // }
+
+//////////// Printing text to the
 
 // int learning(){
 //     printf("Starting to get it now!\n");
@@ -29,12 +31,17 @@
 //     return 0;
 // }
 
-int main(){ // declare integer function named main
-    int this_is_a_number; // declare variable named this_is_a_number
+//////////// User input
 
-    printf("Please enter a number: " ); // print to the console the text "Please enter a number: "
-    scanf("%d", &this_is_a_number ); // %d is a specific placeholder for a signed decimal number, asking the user to give a number. the value is stored in the this_is_a_number variable
-    printf("You entered %d\n", this_is_a_number); // print to the console "You entered " all calls upon the variable storing the value and prints that to the sceen as well
-    getchar(); // this waits for the user to hit enter before the compiler terminates
-    return 0; // this tells the computer the software ran successfully if the program makes it to the end of the code
-}
+// int main(){ // declare integer function named main
+//     int this_is_a_number; // declare variable named this_is_a_number that takes an integer
+
+//     printf("Please enter a number: " ); // print to the console the text "Please enter a number: "
+//     scanf("%d", &this_is_a_number ); // scanf reads and stores user input into variables. %d tells scanf to read in an integer, with this_is_a_number being the variable holding the input. & tells scanf where to store it.
+//     printf("You entered %d\n", this_is_a_number); // print to the console "You entered " and calls upon the variable storing the value and prints that to the sceen as well
+//     getchar(); // this waits for the user to hit enter before the compiler terminates
+//     return 0; // this tells the computer the software ran successfully if the program makes it to the end of the code
+// }
+
+//////////// Simple Math
+
