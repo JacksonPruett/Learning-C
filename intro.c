@@ -105,46 +105,47 @@
 
 // Simple Calculator
 
-#include <stdio.h>
-#include <string.h>
+// #include <stdio.h>
+// #include <string.h>
 
-int main(void)
-{
-    int number1;                                         // declare integer variable number1
-    int number2;                                         // declare integer variable number2
-    char operators[] = {'+', '-', '*', '/'};             // declare character variable with symbol array
-    char choice;                                         // declare variable char
-    printf("Please give me a number: ");                 // print to number request to the console
-    scanf("%d", &number1);                               // scan input for digit and store its value in number1
-    printf("Please Select an Operation, +, -, *, /\n "); // print the request for an operator to the console
-    for (char i = 0; i < 4; i++)                         // iterate through the array of operators by its index
-    {
-        printf("%c", operators[i]); // print the array to the console
-    }
-    printf("\nYour choice: "); // print your choice box to the console
-    scanf(" %c", &choice);     // scan the input for a character value and store it in choice
-    printf("Please give me another number: ");
-    scanf("%d", &number2);
+// int main(void)
+// {
+//     int number1;                                         // declare integer variable number1
+//     int number2;                                         // declare integer variable number2
+//     char operators[] = {'+', '-', '*', '/'};             // declare character variable with symbol array
+//     char choice;                                         // declare variable char
+//     printf("Please give me a number: ");                 // print to number request to the console
+//     scanf("%d", &number1);                               // scan input for digit and store its value in number1
+//     printf("Please Select an Operation, +, -, *, /\n "); // print the request for an operator to the console
+//     for (char i = 0; i < 4; i++)                         // iterate through the array of operators by its index
+//     {
+//         printf("%c", operators[i]); // print the array to the console
+//     }
+//     printf("\nYour choice: "); // print your choice box to the console
+//     scanf(" %c", &choice);     // scan the input for a character value and store it in choice
+//     printf("Please give me another number: ");
+//     scanf("%d", &number2);
 
-    if (choice == '+')
-    {
-        printf("Result: %d\n", number1 + number2);
-    }
-    else if (choice == '-')
-    {
-        printf("Result: %d\n", number1 - number2);
-    }
-    else if (choice == '*')
-    {
-        printf("Result: %d\n", number1 * number2);
-    }
-    else if (choice == '/')
-    {
-        printf("Result: %d\n", number1 / number2);
-    }
-    else
-    {
-        printf("Invalid Operation!\n");
-    }
-    return 0;
-}
+//     if (choice == '+')
+//     {
+//         printf("Result: %d\n", number1 + number2);
+//     }
+//     else if (choice == '-')
+//     {
+//         printf("Result: %d\n", number1 - number2);
+//     }
+//     else if (choice == '*')
+//     {
+//         printf("Result: %d\n", number1 * number2);
+//     }
+//     else if (choice == '/')
+//     {
+//         printf("Result: %d\n", number1 / number2);
+//     }
+//     else
+//     {
+//         printf("Invalid Operation!\n");
+//     }
+//     return 0;
+// }
+
